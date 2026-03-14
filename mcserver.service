@@ -1,0 +1,14 @@
+[Unit]
+Description=Minecraft Paper Server
+After=network.target
+
+[Service]
+Type=simple
+User=radxa
+WorkingDirectory=/home/radxa/mc
+ExecStart=/home/radxa/mc/start.sh
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
